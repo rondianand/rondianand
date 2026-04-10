@@ -1,16 +1,33 @@
-## Hi there 👋
+# 💫 About Me:
 
-<!--
-**rondianand/rondianand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 Sofware Engineer <br>
 
-Here are some ideas to get you started:
+🍔 Full stack developer <br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 I'm currently working as **Associate Software Engineer** and building scalable web applications <br>
+
+👯 I'm looking to collaborate with anyone looking to improve usability of tech <br>
+ 
+🌐 Checkout my portfolio: 
+
+<h3> 💻 Languages and Tools </h3>
+ 
+##
+ 
+<h4> Frontend </h4>
+ 
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,flutter)](https://skillicons.dev)
+ 
+<h4> Backend </h4>
+ 
+[![My Skills](https://skillicons.dev/icons?i=java,nodejs,python)](https://skillicons.dev)
+ 
+<h4> Database </h4>
+ 
+[![My Skills](https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma)](https://skillicons.dev)
+ 
+<h4> Tools </h4>
+ 
+[![My Skills](https://skillicons.dev/icons?i=vscode,idea,git,github,windows,linux)](https://skillicons.dev)
+
+ 
